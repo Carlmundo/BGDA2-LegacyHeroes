@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "source": {
+    "game": "Baldur's Gate: Dark Alliance",
+    "archive": "res/gtext.lmp",
+    "archiveSha256": "2856a537e741da405979e0b7ae3f165205eb5a523471a2fca0e57a2e0fa829d3",
+    "englishSha256": "0233194ff2a51e79bb32eca4dcaa13225b28996c7494f0cb94d41e8f6c799a8d"
+  },
+  "translations": [
+    {
+      "key": "CloseQuarters",
+      "value": "Sword And Fist"
+    },
+    {
+      "key": "CloseQuartersDesc",
+      "value": "+1 to hit and +1 damage for each rank attained."
+    },
+    {
+      "key": "balllightning_name",
+      "value": "Ball Lightning"
+    },
+    {
+      "key": "balllightning_desc",
+      "value": "A ball of electricity travels forth from the caster, striking all nearby foes with lightning."
+    }
+  ]
+}
