@@ -1,7 +1,7 @@
 # Legacy Heroes for Baldur's Gate Dark Alliance II
 
 ## Install
-Download version.dll and put it in your game folder beside `Baldur's Gate - Dark Alliance II.exe`.
+Download [version.dll](https://github.com/Carlmundo/BGDA2-LegacyHeroes/raw/refs/heads/main/version.dll) and put it in your game folder beside `Baldur's Gate - Dark Alliance II.exe`.
 
 ## Features
 Adds Vahn (Human Archer), Adrianna (Elven Sorceress) & Kromlech (Dwarven Fighter) as playable characters to Baldurs Gate Dark Alliance II. They were originally in the first game.
